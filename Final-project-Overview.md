@@ -1,4 +1,9 @@
-## Project Goals and Motivation
+## Project Goals and Motivation 
+ 
+## Title
+
+_Embedded Linux-Based Network Driver for Peer-to-Peer Communication_
+
 ### Project Design Diagram:
 ![block_diagram_PDR](https://github.com/user-attachments/assets/33f345e4-46b3-42fc-8755-33460823dbd3)
 * Learn how to implement a Network Driver
