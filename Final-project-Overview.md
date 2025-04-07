@@ -46,8 +46,8 @@ There are currently *no shared materials* planned for this project.
 ---
 
 ## 🗂️ Source Organization  
-(To be detailed as development progresses)
-
+- Code for Sensor and motor driver will be hosted on https://github.com/cu-ecen-aeld/final-project-nasa7792
+- Code for network driver will be hosted on https://github.com/cu-ecen-aeld/final-project-AbhishekKoppaCU
 ---
 
 ## 👥 Team Overview  
