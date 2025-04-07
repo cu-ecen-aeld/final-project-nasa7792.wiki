@@ -56,3 +56,7 @@ There are currently *no shared materials* planned for this project.
 |--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | *Abhishek Koppa* | - Development and testing of the *Network Driver<br>- Ensuring communication between the **Network Driver and I2C Driver<br>- Implementing **Cryptography* (Bonus) |
 | *Nalin Saxena*   | - *Raspberry Pi Bring-up* using Buildroot<br>- Writing *I2C driver* for VNCL4040<br>- *Interfacing a motor* (e.g., servo)<br>- Full system *testing & integration*      |
+
+
+## Schedule and issues
+A schedule for the project is linked here https://github.com/users/nasa7792/projects/2/views/1
