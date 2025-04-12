@@ -47,7 +47,7 @@ However, two fallback options have been outlined for the project. One of them in
 2. Raspberry Pi programming and Buildroot environment setup  
 3. Integration of an *I2C-based sensor* with the Raspberry Pi  
 4. *Cryptography* (basic encryption and decryption mechanisms for exchanged messages) — Bonus Objective  
-5. *MQTT implementation* — Bonus Objective
+5. *MQTT implementation* — (backup in case custom network driver does not work)
 
 ---
 
