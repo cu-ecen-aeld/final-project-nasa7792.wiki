@@ -1,11 +1,17 @@
-## Project Goals and Motivation 
- 
+## Overview
+
+The idea of the project is to create a simple communication system between 2 raspberry pi(s) with
+a custom network driver. We plan on building on the top of the existing network driver for raspberry pi.
+Additionally we plan on interfacing a VNCL4040 sensor to remotely control a servo motor on the receiver raspberry pi. 
+
 ## Title
 
 _Embedded Linux-Based Network Driver for Peer-to-Peer Communication_
 
 ### Project Design Diagram:
 ![block_diagram_PDR](https://github.com/user-attachments/assets/33f345e4-46b3-42fc-8755-33460823dbd3)
+
+## Project Goals and Motivation 
 * Learn how to implement a Network Driver
 * Interfacing of sensor over I2C on a Linux Environment
 * Integrating the communication between a Kernel Module (Network Driver) and an user space I2C driver
