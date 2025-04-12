@@ -17,7 +17,7 @@ Additionally we plan on interfacing a VNCL4040 sensor to remotely control a serv
 * Interfacing of sensor over I2C on a Linux Environment
 * Integrating the communication between a Kernel Module (Network Driver) and an user space I2C driver
 * Understand the working of Cryptographic elements
-* Interfacing of simple actuatorsa
+* Interfacing of simple actuator 
 
 ## 🛠️ Build System  
 *Buildroot*
