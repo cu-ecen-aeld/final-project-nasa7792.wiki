@@ -58,8 +58,9 @@ There are currently *no shared materials* planned for this project.
 ---
 
 ## 🗂️ Source Organization  
-- Code for Sensor and motor driver will be hosted on https://github.com/cu-ecen-aeld/final-project-nasa7792
+- Code for Sensor and motor driver will be hosted on https://github.com/nasa7792/AESD_FINAL_PROJECT_TRACKING
 - Code for network driver will be hosted on https://github.com/cu-ecen-aeld/final-project-AbhishekKoppaCU
+- Code for Build root configuration is hosted on - https://github.com/cu-ecen-aeld/final-project-nasa7792
 ---
 
 ## 👥 Team Overview  
