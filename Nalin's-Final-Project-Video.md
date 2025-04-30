@@ -11,3 +11,17 @@ The project is designed to establish wireless communication between two raspberr
 * Writing a simple server with Node js on the sender Rpi
 * Writing a simple react-app on a host machine to display a dynamic ui based on proximity values.
 * Exploring packages to display custom boot image. 
+
+## Demo Video Outline
+
+* The demo video is linked here.
+* The video first provides a general overview of project output with all the parts working together
+* Node js server creation and react front end code overview
+* I2C code overview for the vcnl4040 sensor
+* Motor (pwm) device code running in the receiver with the sysfs interface
+
+## Challenges
+
+* Issues with the I2C sensor later rectified with sending repeated start as per data sheet
+* While developing the react front-end there is a CORS error which prevents the website from making network fetch requests to the server
+
