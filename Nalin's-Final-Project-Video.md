@@ -25,3 +25,13 @@ The project is designed to establish wireless communication between two raspberr
 * Issues with the I2C sensor later rectified with sending repeated start as per data sheet
 * While developing the react front-end there is a CORS error which prevents the website from making network fetch requests to the server
 
+## Lessons Learnt
+
+* Building custom image for required hardware with buildroot
+* Writing a simple Node js server
+* Writing I2C user space driver for sensor.
+
+## References
+
+* https://www.geeksforgeeks.org/node-js-introduction/
+* https://www.youtube.com/watch?v=znaxhjvDS-Y&t=636s
