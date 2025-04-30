@@ -73,3 +73,8 @@ There are currently *no shared materials* planned for this project.
 
 ## Schedule and issues
 A schedule for the project is linked here https://github.com/users/nasa7792/projects/2/views/1
+
+
+## Demo video
+
+The video is linked [here](https://drive.google.com/file/d/1kbuZKygqfEanxl1JekM_QljJ5Kx6NdI8/view?usp=drive_link)
