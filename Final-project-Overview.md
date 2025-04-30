@@ -78,3 +78,8 @@ A schedule for the project is linked here https://github.com/users/nasa7792/proj
 ## Demo video
 
 The video is linked [here](https://drive.google.com/file/d/1kbuZKygqfEanxl1JekM_QljJ5Kx6NdI8/view?usp=drive_link)
+
+## Changes from original plan
+
+* we were unable to procure motor driver for the dc motor hence we replaced this by pwm led
+* we added a node js server and react js front end
