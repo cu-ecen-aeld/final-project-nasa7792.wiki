@@ -14,7 +14,7 @@ The project is designed to establish wireless communication between two raspberr
 
 ## Demo Video Outline
 
-* The demo video is linked here.
+* The demo video is linked [here](https://drive.google.com/file/d/1kbuZKygqfEanxl1JekM_QljJ5Kx6NdI8/view?usp=sharing).
 * The video first provides a general overview of project output with all the parts working together
 * Node js server creation and react front end code overview
 * I2C code overview for the vcnl4040 sensor
